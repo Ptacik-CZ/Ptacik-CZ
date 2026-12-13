@@ -28,13 +28,8 @@
 
 - **[MORTUARY](https://github.com/Ptacik-CZ/mortuary)** — horror-survival night shift. HTML5 Canvas + Web Audio + PWA. **[Play ▶](https://limitlessweb.works/mortuary/)**
 - **[KRNOVKA](https://github.com/Ptacik-CZ/krnovka)** — Christmas horror in a snowed-in cottage. **[Play ▶](https://limitlessweb.works/christmas/)**
-- **[POST MORTEM](https://github.com/Ptacik-CZ/post-mortem)** — psychological horror, one night in a 1994 morgue. **[Play ▶](https://limitlessweb.works/game/)**
 - **[VEILHUNTER](https://github.com/Ptacik-CZ/veilhunter)** — dark-fantasy monster hunt across a custom map. **[Play ▶](https://limitlessweb.works/dark/)**
 - **[Mushroom War](https://github.com/Ptacik-CZ/Mushroom-War)** — action-strategy, pure HTML5.
-
-### 🌐 Web
-
-- **[Běloveská cukrárna](https://github.com/Ptacik-CZ/cukrarna)** — fast, responsive site for a local confectionery. **[Live ▶](https://limitlessweb.works/cukrarna/)**
 
 ---
 
