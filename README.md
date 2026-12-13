@@ -18,15 +18,23 @@
 
 - **[CYBER-SENTINEL](https://github.com/Ptacik-CZ/cyber-sentinel)** — passive, opt-in web security auditor. Headers, SPF/DMARC/DKIM/CAA, certificate-transparency and known-CVE checks, rolled into an A+–F grade. Runs serverless, no API keys. **[Live ▶](https://limitlessweb.works/recon/)**
 
+### 🧰 Apps & AI
+
+- **[RIZZ PACK](https://github.com/Ptacik-CZ/rizz-pack)** — four self-improvement apps on one account: PSL facial analysis (client-side face mesh), RIZZ AI, Live+, ApexEdge. **[Live ▶](https://limitlessweb.works/pack/)**
+- **[MYCELIUM](https://github.com/Ptacik-CZ/mycelium)** — mushroom atlas with AI photo ID and weather-based growth forecast. Offline PWA. **[Live ▶](https://limitlessweb.works/mycelium/)**
+- **[Jídelna+](https://github.com/Ptacik-CZ/jidelna-plus)** — a whole week of school-canteen lunch ordering in a few taps. PWA. **[Live ▶](https://jidelna.pages.dev)**
+
 ### 🎮 Games (browser, no engine)
 
 - **[MORTUARY](https://github.com/Ptacik-CZ/mortuary)** — horror-survival night shift. HTML5 Canvas + Web Audio + PWA. **[Play ▶](https://limitlessweb.works/mortuary/)**
 - **[KRNOVKA](https://github.com/Ptacik-CZ/krnovka)** — Christmas horror in a snowed-in cottage. **[Play ▶](https://limitlessweb.works/christmas/)**
+- **[POST MORTEM](https://github.com/Ptacik-CZ/post-mortem)** — psychological horror, one night in a 1994 morgue. **[Play ▶](https://limitlessweb.works/game/)**
+- **[VEILHUNTER](https://github.com/Ptacik-CZ/veilhunter)** — dark-fantasy monster hunt across a custom map. **[Play ▶](https://limitlessweb.works/dark/)**
 - **[Mushroom War](https://github.com/Ptacik-CZ/Mushroom-War)** — action-strategy, pure HTML5.
 
-### 🧰 Apps
+### 🌐 Web
 
-- **[Jídelna+](https://github.com/Ptacik-CZ/jidelna-plus)** — a whole week of school-canteen lunch ordering in a few taps. PWA. **[Live ▶](https://jidelna.pages.dev)**
+- **[Běloveská cukrárna](https://github.com/Ptacik-CZ/cukrarna)** — fast, responsive site for a local confectionery. **[Live ▶](https://limitlessweb.works/cukrarna/)**
 
 ---
 
