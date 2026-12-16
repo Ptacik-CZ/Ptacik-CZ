@@ -1,44 +1,59 @@
-<h1 align="center">Štěpán · PtacikCZ</h1>
+<h1 align="center">Štěpán Ptáček</h1>
 
 <p align="center">
-  <b>Independent web developer · founder of <a href="https://limitlessweb.works">Limitless Webworks</a></b><br>
-  I build custom web apps, tools and games — hand-coded from scratch, no templates.<br>
-  Lately focused on <b>defensive web security</b>.
+  <b>Defensive web security</b><br>
+  Secondary-school student and independent web developer from the Czech Republic.<br>
+  I harden the sites I build and write tools that check them.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Web-apps_·_tools_·_games-0b0b0b?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Defensive-web_security-16a34a?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Focus-defensive_web_security-16a34a?style=for-the-badge">
   <img src="https://img.shields.io/badge/Edge-Cloudflare_Workers-f38020?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Czech_National-Cybersecurity_Competition-1f6feb?style=for-the-badge">
 </p>
 
 ---
 
-### 🔐 Security
+### 🔐 CYBER-SENTINEL — passive web security scanner
 
-- **[CYBER-SENTINEL](https://github.com/Ptacik-CZ/cyber-sentinel)** — passive, opt-in web security auditor. Headers, SPF/DMARC/DKIM/CAA, certificate-transparency and known-CVE checks, rolled into an A+–F grade. Runs serverless, no API keys. **[Live ▶](https://limitlessweb.works/recon/)**
+A free, **passive, opt-in** scanner that shows what a website exposes to the public — and how to fix it.
 
-### 🧰 Apps & AI
+- **Security headers & cookies** (CSP, HSTS, X-Frame-Options, SameSite, …)
+- **TLS versions and the certificate**, weak-cipher checks
+- **Email & DNS hygiene** — SPF, DMARC, DKIM, CAA
+- **Subdomains** from Certificate Transparency logs
+- **Known vulnerabilities** of detected libraries and WordPress plugins (OSV.dev, FIRST EPSS, CISA KEV)
+- **Secrets** accidentally left in public JavaScript
+- **Open ports** read from Shodan's public InternetDB — never scanned actively
 
-- **[RIZZ PACK](https://github.com/Ptacik-CZ/rizz-pack)** — four self-improvement apps on one account: PSL facial analysis (client-side face mesh), RIZZ AI, Live+, ApexEdge. **[Live ▶](https://limitlessweb.works/pack/)**
-- **[MYCELIUM](https://github.com/Ptacik-CZ/mycelium)** — mushroom atlas with AI photo ID and weather-based growth forecast. Offline PWA. **[Live ▶](https://limitlessweb.works/mycelium/)**
-- **[Jídelna+](https://github.com/Ptacik-CZ/jidelna-plus)** — a whole week of school-canteen lunch ordering in a few taps. PWA. **[Live ▶](https://jidelna.pages.dev)**
+It uses only publicly available information. It **doesn't scan ports itself, doesn't probe hidden paths, respects `robots.txt`, and masks personal data.** Every finding comes with severity, impact and a concrete fix, exported as a written report.
 
-### 🎮 Games (browser, no engine)
-
-- **[MORTUARY](https://github.com/Ptacik-CZ/mortuary)** — horror-survival night shift. HTML5 Canvas + Web Audio + PWA. **[Play ▶](https://limitlessweb.works/mortuary/)**
-- **[KRNOVKA](https://github.com/Ptacik-CZ/krnovka)** — Christmas horror in a snowed-in cottage. **[Play ▶](https://limitlessweb.works/christmas/)**
-- **[VEILHUNTER](https://github.com/Ptacik-CZ/veilhunter)** — dark-fantasy monster hunt across a custom map. **[Play ▶](https://limitlessweb.works/dark/)**
-- **[Mushroom War](https://github.com/Ptacik-CZ/Mushroom-War)** — action-strategy, pure HTML5.
+**[Live ▶](https://limitlessweb.works/recon/)** · [showcase repo](https://github.com/Ptacik-CZ/cyber-sentinel)
 
 ---
 
-### 🛠️ Stack
+### 🏆 Czech National Cybersecurity Competition (2026)
 
-`TypeScript` · `JavaScript` · `HTML5 / Canvas` · `Web Audio` · `Cloudflare Pages & Workers` · `PWA / service workers` · `Python`
+11th year, organised by the Centre for Cybersecurity.
 
-### 📫 Reach me
+- **Round 1** — full score **54/54**, **5th** in the Hradec Králové region (secondary-school category, 250+ competitors)
+- **Round 2** — full score **80/80**, **18th of 538** nationwide
 
-**[limitlessweb.works](https://limitlessweb.works)**
+[Confirmed by my school ▶](https://www.gymnachod.cz/aktuality/kybersoutez-uspech-v-prvnim-i-druhem-kole/)
 
-<sub>Project repositories here are showcases — source for commercial projects is proprietary and not included.</sub>
+---
+
+### 🛡️ How I harden my own sites
+
+- Strict **Content-Security-Policy** with hashed inline scripts, no `unsafe-inline`
+- **HSTS**, secure cookies, modern TLS only
+- **`security.txt`** per [RFC 9116](https://limitlessweb.works/.well-known/security.txt)
+- **A+** on [Mozilla HTTP Observatory](https://developer.mozilla.org/en-US/observatory/analyze?host=limitlessweb.works)
+
+### 🧰 Working with
+
+`HTTP security headers` · `TLS` · `SPF / DMARC / DKIM / CAA` · `Certificate Transparency` · `known-CVE triage` · `OWASP Top 10` · `Cloudflare Pages & Workers` · `TypeScript` · `Python`
+
+### 📫 Contact
+
+**[limitlessweb.works](https://limitlessweb.works)** · security contact in [security.txt](https://limitlessweb.works/.well-known/security.txt)
